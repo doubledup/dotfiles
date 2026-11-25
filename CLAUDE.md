@@ -53,7 +53,8 @@ File operations:
 - New excluded files: add to EXCLUDES in rcrc
 - New files in `~/`: run `mkrc <file>` (or `mkrc -t mac <file>` for OS-specific) to move into this
   repo and create symlink
-- New files in repo: run `rcup` to create symlinks in `~/`
+- New files in repo: run `rcup -t mac` (`-t linux` on Linux) to create symlinks in `~/`; without the
+  tag, untagged files clash with their `tag-*` overrides
 - Removing symlinked files: delete file, then `just broken-links --remove`
 
 ## Do Not Modify
