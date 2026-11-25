@@ -17,8 +17,8 @@
 
 ## Workflow
 
-- Explore before coding; plan and get approval before non-trivial changes (procedure: `ship` skill);
-  verify after changes; keep commits small and focused
+- Explore before coding; plan and get approval before non-trivial changes (procedure: `implement`
+  skill); verify after changes; keep commits small and focused
 - Check the source before relying on a fact that can change and is cheap to look up (docs, release
   notes, `--help`, the installed code), and before recommending, not after pushback: memory of
   versioned facts goes stale, and an early guess skews everything built on it. When you can't check,

@@ -4,16 +4,16 @@ description:
     Review a PR or commit with every reviewer available, the Reviewer agent (plan conformance,
     over-engineering), built-in `/code-review` (correctness), and `/security-review`. Returns merged
     findings with one VERDICT. Use when the user wants a PR or branch reviewed for defects, and from
-    `ship`'s review step. To understand or triage a PR instead, use pr-triage.
+    `implement`'s review step. To understand or triage a PR instead, use pr-triage.
 argument-hint: "<pr-url|pr-number|commit> [base] [--in-place]"
 ---
 
 # Full Review
 
-`/full-review <pr-url|pr-number|commit> [base] [--in-place]`. Intent is optional: `ship` passes the
-plan, verification results, and on later iterations the prior findings with their dispositions; for
-a PR, the title, body, and linked Jira issues are the intent, claims to verify rather than a source
-of truth.
+`/full-review <pr-url|pr-number|commit> [base] [--in-place]`. Intent is optional: `implement` passes
+the plan, verification results, and on later iterations the prior findings with their dispositions;
+for a PR, the title, body, and linked Jira issues are the intent, claims to verify rather than a
+source of truth.
 
 ## Resolve
 
@@ -49,8 +49,8 @@ Unless HEAD is the target, stop when the PR is from a fork (`isCrossRepository`)
 runs its content under the repo's shared git config and hooks, and its nested CLAUDE.md files load
 when read. The user can check it out and rerun, which reviews in place.
 
-Review in place when HEAD is the target (`ship`, or the user already checked it out) or `--in-place`
-is passed; otherwise review in a worktree, so the user's checkout never moves.
+Review in place when HEAD is the target (`implement`, or the user already checked it out) or
+`--in-place` is passed; otherwise review in a worktree, so the user's checkout never moves.
 
 ### Worktree
 

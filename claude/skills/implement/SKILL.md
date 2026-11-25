@@ -1,5 +1,5 @@
 ---
-name: ship
+name: implement
 description:
     Plan, execute, and review a non-trivial change with approval gates and Reviewer loops. Use
     before implementing any change that modifies Claude Code configuration (rules, agents, skills,
@@ -7,7 +7,7 @@ description:
     steps, whether or not the user names this skill.
 ---
 
-# Ship
+# Implement
 
 Plan, get approval, execute concern by concern, review the diff. Change request: $ARGUMENTS
 

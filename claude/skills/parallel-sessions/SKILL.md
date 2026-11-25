@@ -63,9 +63,9 @@ Run `git fetch`, then one `Agent` call per issue, all in one message, with `isol
   type that must change changes minimally and additively.
 - The issue's items, what's out of scope, and any lookup they need. Each bug starts with a test that
   fails without the fix.
-- Plan, then proceed: the user approved the run, which stands in for `ship`'s approval gates, plan
-  and PR. Skip `ship`'s review loop too: the coordinator runs it. Stop and report instead of
-  guessing on a new dependency or tool, an ambiguous rule, or work outside the scope.
+- Plan, then proceed: the user approved the run, which stands in for `implement`'s approval gates,
+  plan and PR. Skip `implement`'s review loop too: the coordinator runs it. Stop and report instead
+  of guessing on a new dependency or tool, an ambiguous rule, or work outside the scope.
 - Commit in small steps per git.md. Run git commands from the worktree without a `cd` or a script
   around them (worktree isolation refuses a git call whose target it can't verify), with multi-line
   text in `-F` / `--body-file` files named `msg-<issue>-<n>.txt` in the scratchpad: agents and the
@@ -92,13 +92,14 @@ agent's worktree (`cd` there in its own Bash call), and only while its agent isn
 1. Run `git fetch`, then merge `origin/main` into the branch (git.md). Resolve textual conflicts
    yourself and commit the merge, then re-run the checks and push. For a conflict in logic,
    `git merge --abort` and hand it back to the owning agent through SendMessage.
-2. While the PR is still a draft, run the `ship` review loop with `/full-review <pr>`, whatever the
-   PR's size, giving the Reviewer the worktree's path as the repo root: subagents start in the main
-   checkout. The coordinator reviews, never the PR's author. Decide each finding explicitly: fix
-   now, document, or file a follow-up issue. Fixes go to the owning agent (wait for its completion
-   notification) or are made here, one commit per finding; re-run the checks and push before the
-   next iteration, from a detached HEAD with `git push origin HEAD:<branch>`, then check the PR's
-   head SHA moved. A fix that changes the design gets another review round. Draft pushes cost no CI.
+2. While the PR is still a draft, run the `implement` review loop with `/full-review <pr>`, whatever
+   the PR's size, giving the Reviewer the worktree's path as the repo root: subagents start in the
+   main checkout. The coordinator reviews, never the PR's author. Decide each finding explicitly:
+   fix now, document, or file a follow-up issue. Fixes go to the owning agent (wait for its
+   completion notification) or are made here, one commit per finding; re-run the checks and push
+   before the next iteration, from a detached HEAD with `git push origin HEAD:<branch>`, then check
+   the PR's head SHA moved. A fix that changes the design gets another review round. Draft pushes
+   cost no CI.
 3. Below MEDIUM, or once the user says to proceed: `gh pr ready`, then wait on the ready run itself:
    `gh pr checks --watch` can return on a skipped draft run while the real one is still going.
    Repeat `gh run list --branch <branch> --limit 1 --json databaseId,conclusion` until the newest
