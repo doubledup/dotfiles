@@ -53,3 +53,10 @@ could bite"). Avoid:
   the thing", "In summary"
 - Contrast framing: "It's not X, it's Y", "not just X but Y"
 - Triplets of adjectives or clauses added for rhythm, and closing lines that restate the body
+- Stock verbs and labels: "land"/"lands" for shipping or completing, "surfaced", "candid", "opened
+  up", "carrying" (as in "carrying real customers")
+- Abstract comparisons that hide the fact: "wider than the risk", "kept a stable view"; say what
+  happened instead ("blocked the whole monorepo when only one service was at risk")
+- Repeated structure: the same opener in every table cell or list item, a thesis then a colon then
+  examples, stiff "Next:" labels where a sentence would do, noun-phrase fragments in place of
+  sentences, and lists stacked with semicolons
