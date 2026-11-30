@@ -37,6 +37,8 @@ Plan, get approval, execute concern by concern, review the diff. Change request:
   any scope change.
 - Commit concern by concern: finish one concern's edits across all its files, commit, then start the
   next. Don't run the full test suite per commit; a cheap check on a just-edited file is fine.
+- After the last concern, run `/simplify <base>...HEAD` unless `git diff <base>..HEAD --stat` shows
+  20 or fewer changed lines. Commit its fixes as fix-up commits, grouped by the concern they touch.
 - If a step still fails after 2 debugging attempts, stop and ask.
 
 ## 3. Review
