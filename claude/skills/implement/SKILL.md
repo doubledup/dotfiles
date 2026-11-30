@@ -20,7 +20,8 @@ Plan, get approval, execute concern by concern, review the diff. Change request:
     - Files touched (a table)
     - The main design decision
     - At least one rejected alternative, with the reason
-    - The assertions used to verify the change (for UI-affecting changes, specific manual checks)
+    - The assertions used to verify the change (for UI-affecting changes, specific manual checks),
+      and any uncertain behavior it relies on, with its source (link, test, or code)
 3. Budget the diff: target 400 or fewer changed lines; suggest splitting at 400+; split at 1500+
    unless there is extraordinary justification.
 4. If any trigger in this skill's description applies, run the review loop (below) with the Reviewer
