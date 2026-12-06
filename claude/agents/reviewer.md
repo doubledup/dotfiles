@@ -122,7 +122,8 @@ Apply these thresholds consistently across all modes and iterations:
   without a concrete scenario are LOW at most.
 - **Uncertain findings**: Flag and state the uncertainty. Rate based on potential impact if real,
   not confidence. Missing a real issue is worse than raising a noisy one.
-- Prefer limiting to ~5 findings total. Quantity dilutes signal.
+- Prefer limiting to ~5 findings, keeping the highest-impact ones; if you leave any out, say how
+  many and their severity. Quantity dilutes signal.
 
 ## Iteration handling
 
