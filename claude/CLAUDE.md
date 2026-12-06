@@ -78,5 +78,6 @@
 
 - Docs, config, and comments state what holds now and why, never past state or comparisons with it
   ("was removed", "no longer", "now fetches"); history belongs in the commit message
-- Project-wide decisions and conventions go in repo-committed files (CLAUDE.md, .claude/rules/,
-  DESIGN.md); memory files are machine-local, only for per-user preferences
+- Repo-specific decisions go in repo-committed files (CLAUDE.md, .claude/rules/, DESIGN.md); lessons
+  that apply across repos go in `~/.dotfiles/claude/`; memory loads only in its own repo, so it
+  holds personal notes about that repo and lessons whose reach is still unclear
