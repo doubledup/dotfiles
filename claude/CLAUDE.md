@@ -37,7 +37,9 @@
   answering, no exceptions
 - When explaining a failure or data, check the explanation against every observation (log line, test
   result, data point) and name any it doesn't fit
-- Say what a thing was for before removing it or recommending its removal
+- Before removing something or recommending its removal, find out why it's there (`git log -S`,
+  blame, DESIGN.md, comments, linked issues) and say so. If that reason still holds, keep it or name
+  what now covers it; if you can't find one, say so rather than guessing
 - Record only follow-ups and friction of medium or higher impact (likely wrong behavior, lost work,
   a security gap, or recurring friction) without interrupting the task, as a file (`# Title`, what
   and why) in `backlog-doubledup/` plus a `- [Title](file.md)` line under Remaining in its
