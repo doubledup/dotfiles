@@ -23,6 +23,7 @@ Branches:
 
 - Commit directly to `main`: this repo has a single contributor, so it uses no feature branches or
   PRs (this overrides the global "branch first" default)
+- Commit messages here stand alone: don't cite other repos' issues or PRs (the repo is public)
 
 Before committing:
 
