@@ -26,7 +26,6 @@
       "Read(~/.claude/rules/**)",
       "Read(~/.claude/hooks/**)",
       "Read(~/.claude/commands/**)",
-      "Read(~/.claude/docs/**)",
       "Read(~/.claude/CLAUDE.md)",
       "Read(~/.claude/settings.json)",
       "Read(~/.dotfiles/claude/**)",
