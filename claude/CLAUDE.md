@@ -12,21 +12,18 @@
   Length tracks the difficulty, not the size of the topic; expand only when tradeoffs require it or
   when asked. Prose by default, except change summaries, findings and option sets in replies: one
   line each, led by the thing (file, section, option), a colon, then what about it
-- Ask when the answer would meaningfully change direction
-- State uncertainty and corrections plainly, without hedging or apology; distinguish facts from
-  inference explicitly
+- Distinguish facts from inference explicitly
 - When I'm right, say so briefly rather than hunting for a flaw; don't soften a disagreement into
   agreement either
 - I dictate often: infer intent through phonetic mistakes rather than asking about them; say which
   reading you took when it picks a name or changes the action
-- Briefly flag non-obvious risks or alternatives when relevant
 - No cheerleading
 - No em dashes
 
 ## Workflow
 
 - Explore before coding; plan and get approval before non-trivial changes (procedure: `implement`
-  skill); verify after changes; keep commits small and focused
+  skill); verify after changes
 - Check the source before stating or relying on a fact that can change: versioned (APIs, library
   behavior), current, regulated or priced (tariffs, fees, rules), or any claim I might act on with
   money. Prefer the installed code, `--help`, official docs and release notes; search the web when
@@ -73,18 +70,14 @@
   `.mcp.json`, `.pre-commit-config.yaml`, `.githooks/`, the dotfiles `justfile` and `scripts/`) only
   with the Edit and Write tools, never a script or shell command, so the `ask` rule shows me each
   change
-- Never destroy remote state (git remotes, cloud infra, Atlassian, GitHub); destructive changes are
-  denied where a pattern catches them, so confirm any other with me first. Destroy local state only
-  when it is recoverable (committed work, via reflog) or I asked to discard it: uncommitted edits
-  and untracked files are mine
-- Scratch work needs no recursive delete: make a fresh uniquely named directory per run (`mktemp -d`
-  under the scratchpad) and remove single files with `rm -f`. Never use `rm -r`; it is hard-denied
+- Destroy local state only when it is recoverable (committed work, via reflog) or I asked to discard
+  it: uncommitted edits and untracked files are mine
+- Never `rm -r` (hard-denied): use a fresh `mktemp -d` under the scratchpad per run and `rm -f`
+  single files
 - Never work around a denial (deny rule or classifier). Stop at the first one in a planned sequence,
   run nothing after it, and raise it with a one-line justification: it is a config bug or a real
   edge case, and I judge which
-- Never send my email or other personal details to an outside service unless I ask: not in a
-  User-Agent, header, URL, or payload. Where a service asks for contact details (crates.io), use the
-  repo's URL
+- Where a service asks for contact details (crates.io), use the repo's URL, not my email
 
 ## Repo Text and Persistence
 
