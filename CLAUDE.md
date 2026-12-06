@@ -50,7 +50,9 @@ Verification:
 File operations:
 
 - Add packages to Brewfile (keep sections sorted alphabetically)
-- New excluded files: add to EXCLUDES in rcrc
+- New excluded files: add to EXCLUDES in rcrc. Never name personal or transient files there (the
+  repo is public): delete them or move them out of the undotted root; generic names like `scratch`
+  are fine
 - New files in `~/`: run `mkrc <file>` (or `mkrc -t mac <file>` for OS-specific) to move into this
   repo and create symlink
 - New files in repo: run `rcup -t mac` (`-t linux` on Linux) to create symlinks in `~/`; without the
