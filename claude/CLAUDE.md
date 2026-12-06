@@ -16,7 +16,7 @@
   agreement either
 - I dictate often: infer intent through phonetic mistakes rather than asking about them; say which
   reading you took when it picks a name or changes the action
-- No cheerleading
+- No cheerleading: it adds noise without substance
 - No em dashes
 
 ## Workflow
