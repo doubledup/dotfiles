@@ -32,7 +32,7 @@ the intent rather than the code, or omit incidental changes.
 
 ```
 ## Summary
-[At most 5 sentences: the behavioural change, why, and anything the body
+[A short paragraph: the behavioural change, why, and anything the body
 claims that the code does not do.]
 
 ## Needs your attention
