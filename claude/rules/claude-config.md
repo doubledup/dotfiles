@@ -14,6 +14,9 @@ paths:
   discretionary/best-effort), not a hook, not duplicating the content into the prompt
 - Anything behind an instruction to load, fetch, or invoke is model-mediated. If it must always
   apply, it must always be in context
+- List OR triggers with the unconditional ones first and the familiar one (step count, size) last,
+  and say explicitly that the familiar one doesn't override the others: the model tends to check
+  only the familiar trigger
 - Verify fields against the reference before writing them, not from memory: config is version-gated,
   and a wrong-but-valid choice passes `just check`. Settings:
   https://code.claude.com/docs/en/settings; agents:
