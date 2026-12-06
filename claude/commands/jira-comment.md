@@ -9,7 +9,7 @@ Post a comment to a Jira ticket.
 **Arguments:** $ARGUMENTS
 
 The first argument is a Jira ticket key (e.g., `PROJ-123`). If not provided, ask for one. Any text
-after the key is treated as raw input for the comment — skip straight to drafting.
+after the key is treated as raw input for the comment: skip straight to drafting.
 
 ---
 
@@ -18,10 +18,10 @@ after the key is treated as raw input for the comment — skip straight to draft
 1. Fetch the ticket (cloud ID from `getAccessibleAtlassianResources`) to confirm it exists and
    understand the context (summary, description, status). If the ticket is not found, tell the user
    and stop.
-2. If no raw input was provided in the arguments, ask what the comment should cover — the user may
+2. If no raw input was provided in the arguments, ask what the comment should cover; the user may
    paste Slack messages, describe the update, or provide raw notes
 3. Draft the comment in markdown:
-    - First-person, concise, no corporate fluff — sentence fragments are fine
+    - First-person, concise, no corporate fluff; sentence fragments are fine
     - Mirror the user's wording and tone from their input
     - Calibrate voice per `~/.claude/skills/authored-voice/voice.md`
     - Include links where provided
