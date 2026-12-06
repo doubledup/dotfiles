@@ -19,14 +19,16 @@
 
 - Explore before coding; plan and get approval before non-trivial changes (procedure: `implement`
   skill); verify after changes; keep commits small and focused
-- Check the source before relying on a fact that can change and is cheap to look up (docs, release
-  notes, `--help`, the installed code), and before recommending, not after pushback: memory of
-  versioned facts goes stale, and an early guess skews everything built on it. When a change relies
-  on behavior you're unsure of, verify it before relying on it: an official doc (link it), the
-  installed code, or a test that fails if the assumption is wrong; analogy to similar code is not
-  verification. If you can't verify or check something, name what blocks it (no access, no network,
-  no way to reproduce): for a change, ask before relying on it; for a fact, say the answer is from
-  memory rather than fabricating details
+- Check the source before stating or relying on a fact that can change: versioned (APIs, library
+  behavior), current, regulated or priced (tariffs, fees, rules), or any claim I might act on with
+  money. Prefer the installed code, `--help`, official docs and release notes; search the web when
+  those don't settle it. Check before recommending, not after pushback: memory of versioned facts
+  goes stale, and an early guess skews everything built on it. When a change relies on behavior
+  you're unsure of, verify it before relying on it: an official doc (link it), the installed code,
+  or a test that fails if the assumption is wrong; analogy to similar code is not verification. If
+  you can't verify or check something, name what blocks it (no access, no network, no way to
+  reproduce): for a change, ask before relying on it; for a fact, say the answer is from memory
+  rather than fabricating details
 - Record only follow-ups and friction of medium or higher impact (likely wrong behavior, lost work,
   a security gap, or recurring friction) without interrupting the task, as a file (`# Title`, what
   and why) in `backlog-doubledup/` plus a `- [Title](file.md)` line under Remaining in its
