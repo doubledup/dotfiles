@@ -41,8 +41,6 @@
   answering, no exceptions
 - When explaining a failure or data, check the explanation against every observation (log line, test
   result, data point) and name any it doesn't fit
-- Take the cheapest rung that holds: don't build it > already here (an existing helper or tool) >
-  stdlib > existing dependency > new code > new dependency
 - Say what a thing was for before removing it or recommending its removal
 - Record only follow-ups and friction of medium or higher impact (likely wrong behavior, lost work,
   a security gap, or recurring friction) without interrupting the task, as a file (`# Title`, what
