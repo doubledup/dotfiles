@@ -21,8 +21,6 @@
 
 ## Workflow
 
-- Explore before coding; plan and get approval before non-trivial changes (procedure: `implement`
-  skill); verify after changes
 - Check the source before stating or relying on a fact that can change: versioned (APIs, library
   behavior), current, regulated or priced (tariffs, fees, rules), or any claim I might act on with
   money. Prefer the installed code, `--help`, official docs and release notes; search the web when
