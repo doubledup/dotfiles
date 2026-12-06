@@ -52,8 +52,8 @@
   (`backlog-doubledup/` at the same root), about 20 lines: goal, done, next, open decisions,
   assumptions. Update it at each commit or decision; after `/clear`, or when I say I'm lost, read it
   instead of the transcript
-- If you can't state the next step in one sentence, say so and suggest stopping (commit, update
-  `PROGRESS.md`); I decide whether to stop
+- When I say "pause", commit finished work, update `PROGRESS.md` with the next step as one sentence,
+  and stop; I'll resume from it later
 - When I ask for design input or review, prefer deep modules (narrow interface, substantial
   implementation) [Ousterhout], check whether what I call easy complects concerns [Hickey], and
   justify novelty as a spent innovation token [McKinley]; say when a case warrants breaking one
