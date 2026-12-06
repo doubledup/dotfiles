@@ -48,6 +48,12 @@
   worktrees share it; user-config items (Claude Code, shell, editor, tools): in `~/.dotfiles/`. If a
   write is refused, list them for me; otherwise read a backlog only when asked ("continue the
   backlog")
+- For work spanning several steps or decisions, keep `PROGRESS.md` beside the backlog
+  (`backlog-doubledup/` at the same root), about 20 lines: goal, done, next, open decisions,
+  assumptions. Update it at each commit or decision; after `/clear`, or when I say I'm lost, read it
+  instead of the transcript
+- If you can't state the next step in one sentence, say so and suggest stopping (commit, update
+  `PROGRESS.md`); I decide whether to stop
 - When I ask for design input or review, prefer deep modules (narrow interface, substantial
   implementation) [Ousterhout], check whether what I call easy complects concerns [Hickey], and
   justify novelty as a spent innovation token [McKinley]; say when a case warrants breaking one
