@@ -1,7 +1,6 @@
 ## Environment
 
-- Shell: fish; editor: neovim; terminal: kitty; OS: macOS primary, Linux occasionally; BSD tools on
-  macOS, not GNU
+- Shell: fish; BSD tools on macOS, not GNU
 - Search: rg and fd, not grep/find
 - Rust for new programs when the language is my choice
 - GitHub username: doubledup
