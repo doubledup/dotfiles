@@ -14,6 +14,9 @@ paths:
   discretionary/best-effort), not a hook, not duplicating the content into the prompt
 - Anything behind an instruction to load, fetch, or invoke is model-mediated. If it must always
   apply, it must always be in context
+- Before adding an `allow`, check user, project and local settings for a matching `ask` or `deny`:
+  deny, then ask, then allow wins across all files, so a user-level `ask` silently defeats a
+  project-level `allow`
 - List OR triggers with the unconditional ones first and the familiar one (step count, size) last,
   and say explicitly that the familiar one doesn't override the others: the model tends to check
   only the familiar trigger
