@@ -16,6 +16,8 @@ abbr ca claude agents
 
 # ghq
 abbr ghq 'SHELL=(command -v fish) ghq'
+# clone over SSH, then open a fish subshell in the repo
+abbr ghg 'SHELL=(command -v fish) ghq get -l -p'
 
 # homebrew
 abbr b brew
