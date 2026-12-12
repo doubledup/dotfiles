@@ -288,7 +288,7 @@
     "enabled": true,
     "mode": "hold"
   },
-  "skipWorkflowUsageWarning": false,
+  "skipWorkflowUsageWarning": true,
   "theme": "auto",
   "idleCompaction": false,
   "remoteControlAtStartup": false,
