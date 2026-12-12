@@ -38,7 +38,8 @@ Review comments:
 - When the fix is known, propose it directly; use suggestion blocks when helpful
 - Prefer consistency with existing in-repo conventions unless there is a strong reason to diverge
 - Link every file mentioned with a permalink (blob URL pinned to the commit SHA, not a branch), with
-  a line anchor (`#L44-L55`) when pointing at specific code
+  a line anchor (`#L44-L55`) when pointing at specific code. Without the repo and SHA, write
+  `<permalink: path#Lx-Ly>`; never construct one
 - When listing multiple files, use bullet lists with link text shortened to filename + line
 - When partially addressed, enumerate exactly what remains: name files, fields, lines. No vague "a
   few places" phrasing.
@@ -66,4 +67,4 @@ Replies:
 - Substantiate documentation/behavior claims with a link to the source (code, official docs,
   schema), not just an assertion
 - Keep review-thread replies short: one sentence stating the outcome (fixed in `<sha>`, or the
-  reason for rejecting), without restating context already covered elsewhere
+  reason for rejecting; never invent a SHA), without restating context already covered elsewhere

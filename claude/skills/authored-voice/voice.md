@@ -28,10 +28,10 @@ personal voice signal. Review-comment labels and decorations (nitpick, issue, is
 suggestion, question, praise, etc.) follow the Conventional Comments format
 (conventionalcomments.org) rather than being a personal quirk; apply them without treating them as
 distinctive voice. What is personal: non-blocking feedback gets routed away from the thread rather
-than relitigated, either to a follow-up ticket or cited as "discussed offline"; approvals aren't
-held hostage to open nits; large PRs get flagged for proactive splitting before any code-level
-feedback; disagreement states a firm preference, then offers a concrete non-blocking offramp rather
-than digging in.
+than relitigated, either to a follow-up ticket he names or, only when he says it happened, cited as
+"discussed offline" (otherwise leave a placeholder); approvals aren't held hostage to open nits;
+large PRs get flagged for proactive splitting before any code-level feedback; disagreement states a
+firm preference, then offers a concrete non-blocking offramp rather than digging in.
 
 ## 4. Voice fingerprints
 
