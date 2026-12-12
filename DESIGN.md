@@ -251,11 +251,11 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   (the Reviewer plus `/code-review` and `/security-review`, one VERDICT; accepted cost: up to 3
   sources plus a confirm pass per iteration; `/code-review` returns unverified findings, so built-in
   MEDIUM+ goes to the Reviewer to confirm, and an unconfirmed one drops to LOW, or `implement`'s
-  loop never converges), `ponytail`, `pr-triage`, `claude-permissions`, `handoff`, `authored-voice`
-  (PR comms rules plus `voice.md`, loaded only when drafting text in the user's voice; rejected: an
-  output style, inert while another style is active, and a rule, loaded every session),
-  `parallel-sessions` (subagents in worktrees open draft PRs; this session reviews and merges them;
-  repo facts live in each repo's CLAUDE.md), `pr-first-pass` (user-invoked only; posts
+  loop never converges), `ponytail`, `i-have-adhd`, `pr-triage`, `claude-permissions`, `handoff`,
+  `authored-voice` (PR comms rules plus `voice.md`, loaded only when drafting text in the user's
+  voice; rejected: an output style, inert while another style is active, and a rule, loaded every
+  session), `parallel-sessions` (subagents in worktrees open draft PRs; this session reviews and
+  merges them; repo facts live in each repo's CLAUDE.md), `pr-first-pass` (user-invoked only; posts
   `full-review`'s MEDIUM+ findings on a colleague's PR as one review before the user's own; always
   `COMMENT`, since approving or requesting changes belongs to the user's review; its body's
   first-pass marker line is the one place Claude's authorship is stated outside the `claude`
@@ -291,7 +291,7 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   Everything else in `~/.claude` prompts. This gates the file tools only; Bash reads are left to the
   classifier
 
-**Ponytail vendored as a skill, not installed as a plugin:**
+**Third-party skills vendored, not installed as plugins (ponytail, i-have-adhd):**
 
 - Ponytail is a minimalism ruleset ("the best code is the code you never wrote") whose entire value
   is one 6.6 KB markdown file. `claude/skills/ponytail/SKILL.md` is a verbatim copy; provenance, the
@@ -311,6 +311,13 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
 - Deliberately no `just test` contract check, unlike the kitty watcher: the failure mode here is
   upstream text drift, which needs a human reading a diff, and a network fetch in the test suite
   would fail it on a GitHub rate limit
+- i-have-adhd (output shaping for an ADHD reader) is vendored the same way, with its own
+  `VENDOR.md`. Its upstream plugin adds only a SessionStart hook that injects the skill every
+  session once a flag file exists; rejected for the trust-boundary reason above, and because
+  always-on shaping would override the Concise output style and `claude/CLAUDE.md` communication
+  rules at ~1.8k tokens a session. The skill stays user-invoked (`/i-have-adhd`, upstream's
+  `disable-model-invocation: true`); while active it deliberately overrides "no cheerleading" and
+  lead-with-the-answer, until "stop adhd mode"
 
 **File organization patterns:**
 
