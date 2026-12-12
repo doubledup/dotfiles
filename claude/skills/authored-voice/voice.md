@@ -37,9 +37,9 @@ than digging in.
 
 Suggestions follow a deliberate three-tier softness gradient: "Let's" as the default, "Could we" for
 a softer ask, "Should we" for a genuinely open question. Numbered lists carry tradeoffs and
-multi-part questions in both PRs and Slack. No em dashes; hyphens and colons do that work instead.
-Emoji use is sparse and always singular. Humor is dry, understated, and timing-based, and a soft
-"haha" opener sometimes precedes a substantive correction.
+multi-part questions in both PRs and Slack. No em dashes. Use a hyphen, colon, comma, or
+parentheses. Emoji use is sparse and always singular. Humor is dry, understated, and timing-based,
+and a soft "haha" opener sometimes precedes a substantive correction.
 
 ## 5. Phrases to avoid
 
