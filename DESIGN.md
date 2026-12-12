@@ -300,15 +300,20 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
 - Once invoked, ponytail also shapes every reply: it ends each one with what was skipped or left
   unchecked and any risk. Accepted, as it matches the fact-vs-inference and name-what-blocks-it
   rules in `claude/CLAUDE.md`; the `reviewer` agent puts those lines before its VERDICT line
-- The upstream plugin wraps that file in three Node lifecycle hooks that only inject the file, write
-  a mode flag, and parse `/ponytail`; the `skills/` mechanism covers the first two, and the third is
-  near-worthless (the vendored copy keeps the intensity table in full)
-- Alternatives considered: installing the plugin (rejected: three third-party Node scripts with full
-  user privileges on every session start, prompt submit, and subagent spawn - hooks are gated by
-  neither `permissions` nor the classifier - the largest trust-boundary widening available here for
-  the smallest benefit); putting the ruleset in `claude/CLAUDE.md` (rejected: ~0.9k tokens on every
-  session, coding or not); pinning the marketplace to a tag (rejected with the plugin; upstream tags
-  trailed `main` by 53 commits when evaluated, worse than tracking the branch)
+- The upstream plugin (checked at v5.4.0) wraps that file in three Node hooks plus a module that
+  runs inside Claude Code. SessionStart injects the file filtered to the active level, writes a mode
+  flag, appends a regex map of the project's source, and reads `settings.json` to nudge a statusline
+  setup; UserPromptSubmit parses `/ponytail` and `/ponytail band`, and `band import` spawns a
+  detached reader of past session transcripts; SubagentStart injects the file into subagents. The
+  "band" module writes a per-project task ledger to `~/.config/ponytail/` after every turn (on by
+  default) and can POST each row to a user-set webhook. The `skills/` mechanism covers the injection
+  (the vendored copy keeps the intensity table in full); the rest is unwanted here
+- Alternatives considered: installing the plugin (rejected: third-party Node hooks and an in-process
+  module with full user privileges on every session start, prompt submit, and subagent spawn - hooks
+  are gated by neither `permissions` nor the classifier - the largest trust-boundary widening
+  available here for the smallest benefit); putting the ruleset in `claude/CLAUDE.md` (rejected:
+  ~0.9k tokens on every session, coding or not); pinning the marketplace to a tag (rejected with the
+  plugin; upstream tags trailed `main` by 53 commits when evaluated, worse than tracking the branch)
 - Accepted tradeoff: ponytail is model-invoked rather than injected every session; its frontmatter
   description fires it on any coding task, preferable to a per-session tax
 - Deliberately no `just test` contract check, unlike the kitty watcher: the failure mode here is
