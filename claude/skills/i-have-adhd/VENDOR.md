@@ -12,8 +12,8 @@ vendored; the upstream plugin's always-on SessionStart hook is deliberately not 
 | sha256 | `88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3` |
 
 `SKILL.md` must stay byte-identical to upstream, which is why it is listed in `.prettierignore`.
-Check for upstream drift with `just skill-diff ayghri/i-have-adhd i-have-adhd`; read the diff before
-copying anything across, then update the commit and sha256 above.
+Check for upstream drift with `just skill-diff i-have-adhd`; read the diff before copying anything
+across, then update the commit and sha256 above.
 
 ## License
 

@@ -13,8 +13,8 @@ installed. See `DESIGN.md` for that decision.
 
 `SKILL.md` must stay byte-identical to upstream, which is why it is listed in `.prettierignore` and
 keeps its non-ASCII characters against the repo's usual ASCII-only convention. Check for upstream
-drift with `just skill-diff DietrichGebert/ponytail ponytail`; read the diff before copying anything
-across, then update the commit and sha256 above. Nothing pulls automatically.
+drift with `just skill-diff ponytail`; read the diff before copying anything across, then update the
+commit and sha256 above. Nothing pulls automatically.
 
 The attribution below lives here rather than inside `SKILL.md` so that byte comparison stays
 meaningful.

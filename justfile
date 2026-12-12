@@ -25,13 +25,15 @@ lint:
 # Run format check and lint
 check: fmt-check lint
 
-# Diff a vendored skill against upstream main, e.g. `just skill-diff DietrichGebert/ponytail ponytail`.
-# Exits 0 for up to date, 1 for drift, 2 for a failed fetch, so an offline or
-# rate-limited run cannot masquerade as drift
-skill-diff repo skill:
-    @tmp=$(mktemp "${TMPDIR:-/tmp}/skill-diff-XXXXXX"); \
+# Diff a vendored skill against upstream main, e.g. `just skill-diff ponytail`; the upstream repo
+# comes from the Source row of the skill's VENDOR.md. Exits 0 for up to date, 1 for drift, 2 for a
+# failed fetch, so an offline or rate-limited run cannot masquerade as drift
+skill-diff skill:
+    @repo=$(sed -n 's#^| Source *| https://github.com/\([^ ]*\) .*#\1#p' "claude/skills/{{ skill }}/VENDOR.md"); \
+        [ -n "$repo" ] || { echo "skill-diff: no Source row in claude/skills/{{ skill }}/VENDOR.md" >&2; exit 2; }; \
+        tmp=$(mktemp "${TMPDIR:-/tmp}/skill-diff-XXXXXX"); \
         curl -fsS -H "Accept: application/vnd.github.raw" \
-            "https://api.github.com/repos/{{ repo }}/contents/skills/{{ skill }}/SKILL.md?ref=main" > "$tmp" \
+            "https://api.github.com/repos/$repo/contents/skills/{{ skill }}/SKILL.md?ref=main" > "$tmp" \
             || { rm -f "$tmp"; echo "skill-diff: upstream fetch failed" >&2; exit 2; }; \
         diff -u "claude/skills/{{ skill }}/SKILL.md" "$tmp" && echo "up to date"; \
         rc=$?; rm -f "$tmp"; exit $rc
