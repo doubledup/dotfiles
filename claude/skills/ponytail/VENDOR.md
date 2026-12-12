@@ -8,13 +8,13 @@ installed. See `DESIGN.md` for that decision.
 | ------ | ------------------------------------------------------------------ |
 | Source | https://github.com/DietrichGebert/ponytail                         |
 | Path   | `skills/ponytail/SKILL.md`                                         |
-| Commit | `2ed6c52c9d7e5e56942508591085fd45dea277d3`                         |
-| sha256 | `1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2` |
+| Commit | `df9e89941d50419fd5bcf1de41e28097f1db49b2`                         |
+| sha256 | `9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509` |
 
-`SKILL.md` must stay byte-identical to upstream, which is why it is listed in `.prettierignore` and
-keeps its non-ASCII characters against the repo's usual ASCII-only convention. Check for upstream
-drift with `just skill-diff ponytail`; read the diff before copying anything across, then update the
-commit and sha256 above. Nothing pulls automatically.
+`SKILL.md` must stay byte-identical to upstream, which is why it is listed in `.prettierignore`, and
+why it keeps any non-ASCII characters upstream adds. Check for upstream drift with
+`just skill-diff ponytail`; read the diff before copying anything across, then update the commit and
+sha256 above. Nothing pulls automatically.
 
 The attribution below lives here rather than inside `SKILL.md` so that byte comparison stays
 meaningful.

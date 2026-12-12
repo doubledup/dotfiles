@@ -109,7 +109,7 @@ When reviewing iterations 2+, follow the iteration handling rules below.
 ### Output rules
 
 Omit empty severity sections. The VERDICT line reflects the highest severity present (CLEAR if no
-findings).
+findings) and ends the reply: ponytail's closing skipped/risk lines go before it.
 
 ## Calibration
 

@@ -294,16 +294,19 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
 **Third-party skills vendored, not installed as plugins (ponytail, i-have-adhd):**
 
 - Ponytail is a minimalism ruleset ("the best code is the code you never wrote") whose entire value
-  is one 6.6 KB markdown file. `claude/skills/ponytail/SKILL.md` is a verbatim copy; provenance, the
+  is one 3.5 KB markdown file. `claude/skills/ponytail/SKILL.md` is a verbatim copy; provenance, the
   MIT notice, and the byte-identical vendoring mechanics (prettierignore and non-ASCII exceptions,
   manual `just skill-diff` updates) live in `VENDOR.md` beside it
+- Once invoked, ponytail also shapes every reply: it ends each one with what was skipped or left
+  unchecked and any risk. Accepted, as it matches the fact-vs-inference and name-what-blocks-it
+  rules in `claude/CLAUDE.md`; the `reviewer` agent puts those lines before its VERDICT line
 - The upstream plugin wraps that file in three Node lifecycle hooks that only inject the file, write
   a mode flag, and parse `/ponytail`; the `skills/` mechanism covers the first two, and the third is
   near-worthless (the vendored copy keeps the intensity table in full)
 - Alternatives considered: installing the plugin (rejected: three third-party Node scripts with full
   user privileges on every session start, prompt submit, and subagent spawn - hooks are gated by
   neither `permissions` nor the classifier - the largest trust-boundary widening available here for
-  the smallest benefit); putting the ruleset in `claude/CLAUDE.md` (rejected: ~1.4k tokens on every
+  the smallest benefit); putting the ruleset in `claude/CLAUDE.md` (rejected: ~0.9k tokens on every
   session, coding or not); pinning the marketplace to a tag (rejected with the plugin; upstream tags
   trailed `main` by 53 commits when evaluated, worse than tracking the branch)
 - Accepted tradeoff: ponytail is model-invoked rather than injected every session; its frontmatter
