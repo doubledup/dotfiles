@@ -11,15 +11,15 @@ uses the PR-description register.
 
 ## 2. Directness and hedging
 
-Factual and root-cause statements are flat declaratives with no hedging, often bolded at the
-lead-in. Disagreement is rare; when it appears he states a firm preference, then offers an explicit
-non-blocking offramp rather than digging in. Uncertainty is named plainly in one clause and left
-there ("I can't recall that, I'll defer to you") rather than diluted across a paragraph. In Slack,
-quick decisions are fully direct with no cushioning ("No, keep him"), while diagnostic guesses
-follow a hedge-then-act pattern. Self-correction and ownership are explicit and undefensive. Praise
-in conversation is short, usually one line, and almost always paired with an ask or caveat rather
-than standing alone; a `praise:` review comment stands on its own. A combative, un-resolving
-disagreement does not occur.
+Factual and root-cause statements are flat declaratives with no hedging, often bolded at the lead-in
+in PR descriptions and Slack, never in review comments. Disagreement is rare; when it appears he
+states a firm preference, then offers an explicit non-blocking offramp rather than digging in.
+Uncertainty is named plainly in one clause and left there ("I can't recall that, I'll defer to you")
+rather than diluted across a paragraph. In Slack, quick decisions are fully direct with no
+cushioning ("No, keep him"), while diagnostic guesses follow a hedge-then-act pattern.
+Self-correction and ownership are explicit and undefensive. Praise in conversation is short, usually
+one line, and almost always paired with an ask or caveat rather than standing alone; a `praise:`
+review comment stands on its own. A combative, un-resolving disagreement does not occur.
 
 ## 3. PR and review conventions
 
