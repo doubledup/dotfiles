@@ -6,7 +6,8 @@ Professional-casual across the board, never stiff, contractions used freely. PR 
 review comments sit at similar formality: explanatory but efficient, like walking a colleague
 through a change rather than writing documentation. Slack drops further in ceremony for peer-to-peer
 exchanges and status updates (terse, sometimes one or two words), but tightens back up into
-structured, numbered questions when addressing a manager or an external technical contact.
+structured, numbered questions when addressing a manager or an external technical contact. Jira text
+uses the PR-description register.
 
 ## 2. Directness and hedging
 
