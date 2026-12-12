@@ -1,6 +1,6 @@
 **/lazy-lock.json
 
-# Vendored verbatim from upstream; must stay byte-identical for `just ponytail-diff`
+# Vendored verbatim from upstream; must stay byte-identical for `just skill-diff`
 claude/skills/ponytail/SKILL.md
 
 # Claude Code rewrites this file itself (/config, plugin toggles) with every array
