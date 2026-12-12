@@ -306,7 +306,7 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   the smallest benefit); putting the ruleset in `claude/CLAUDE.md` (rejected: ~1.4k tokens on every
   session, coding or not); pinning the marketplace to a tag (rejected with the plugin; upstream tags
   trailed `main` by 53 commits when evaluated, worse than tracking the branch)
-- Accepted tradeoff: a skill is model-invoked rather than injected every session; its frontmatter
+- Accepted tradeoff: ponytail is model-invoked rather than injected every session; its frontmatter
   description fires it on any coding task, preferable to a per-session tax
 - Deliberately no `just test` contract check, unlike the kitty watcher: the failure mode here is
   upstream text drift, which needs a human reading a diff, and a network fetch in the test suite
