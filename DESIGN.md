@@ -293,8 +293,8 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
 
 **Third-party skills vendored, not installed as plugins (ponytail, i-have-adhd):**
 
-- Ponytail is a minimalism ruleset ("the best code is the code you never wrote") whose entire value
-  is one 3.5 KB markdown file. `claude/skills/ponytail/SKILL.md` is a verbatim copy; provenance, the
+- Ponytail is a minimalism ruleset ("the best code is the code never written") whose entire value is
+  one 3.5 KB markdown file. `claude/skills/ponytail/SKILL.md` is a verbatim copy; provenance, the
   MIT notice, and the byte-identical vendoring mechanics (prettierignore and non-ASCII exceptions,
   manual `just skill-diff` updates) live in `VENDOR.md` beside it
 - Once invoked, ponytail also shapes every reply: it ends each one with what was skipped or left
