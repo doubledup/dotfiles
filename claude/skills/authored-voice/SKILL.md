@@ -43,8 +43,7 @@ Review comments:
 - When listing multiple files, use bullet lists with link text shortened to filename + line
 - When partially addressed, enumerate exactly what remains: name files, fields, lines. No vague "a
   few places" phrasing.
-- Avoid directive close-out wording in non-blocking comments (e.g., "Let's close this out in this
-  PR")
+- In non-blocking comments, don't insist the change land in this PR. "Let's" as an opener is fine
 - Ask questions only when information is missing; otherwise recommend a change
 - Brief rationale: why it matters (correctness, consistency, maintainability, operational risk)
 
