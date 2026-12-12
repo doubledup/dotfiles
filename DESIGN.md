@@ -315,9 +315,9 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   `VENDOR.md`. Its upstream plugin adds only a SessionStart hook that injects the skill every
   session once a flag file exists; rejected for the trust-boundary reason above, and because
   always-on shaping would override the Concise output style and `claude/CLAUDE.md` communication
-  rules at ~1.8k tokens a session. The skill stays user-invoked (`/i-have-adhd`, upstream's
-  `disable-model-invocation: true`); while active it deliberately overrides "no cheerleading" and
-  lead-with-the-answer, until "stop adhd mode"
+  rules at ~1.8k tokens a session. Upstream's frontmatter already makes the skill user-invoked
+  (`/i-have-adhd`); while active it deliberately overrides "no cheerleading" and
+  lead-with-the-answer
 
 **File organization patterns:**
 
