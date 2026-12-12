@@ -30,8 +30,7 @@ suggestion, question, praise, etc.) follow the Conventional Comments format
 distinctive voice. What is personal: non-blocking feedback gets routed away from the thread rather
 than relitigated, either to a follow-up ticket he names or, only when he says it happened, cited as
 "discussed offline" (otherwise leave a placeholder); approvals aren't held hostage to open nits;
-large PRs get flagged for proactive splitting before any code-level feedback; disagreement states a
-firm preference, then offers a concrete non-blocking offramp rather than digging in.
+large PRs get flagged for proactive splitting before any code-level feedback.
 
 ## 4. Voice fingerprints
 
