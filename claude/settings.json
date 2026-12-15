@@ -293,6 +293,9 @@
   "idleCompaction": false,
   "remoteControlAtStartup": false,
   "agentPushNotifEnabled": true,
+  "deniedMcpServers": [
+    { "serverName": "plugin:engineering:slack" }
+  ],
   "autoMode": {
     "environment": [
       "$defaults",
