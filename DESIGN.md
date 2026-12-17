@@ -247,7 +247,8 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   starts at the plan, no spec phase; review loops cap at 3 iterations, then the user decides: 3
   more, proceed or stop; execute ends with `/simplify <base>...HEAD`, before verification so checks
   and review cover its edits, with an explicit range because its default `@{upstream}...HEAD` takes
-  in unrelated unpushed commits; verified: a headless run diffs the passed range), `full-review`
+  in unrelated unpushed commits; verified: a headless run diffs the passed range; each review-fix
+  round likewise ends with `/simplify` over that round's fixes, before re-verify), `full-review`
   (the Reviewer plus `/code-review` and `/security-review`, one VERDICT; accepted cost: up to 3
   sources plus a confirm pass per iteration; `/code-review` returns unverified findings, so built-in
   MEDIUM+ goes to the Reviewer to confirm, and an unconfirmed one drops to LOW, or `implement`'s
