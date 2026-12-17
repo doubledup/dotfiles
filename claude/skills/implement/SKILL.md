@@ -50,9 +50,10 @@ Plan, get approval, execute concern by concern, review the diff. Change request:
    show the user the diff. Warn above 400; above 1500, ask whether to review or split.
 3. Run the review loop with `/full-review HEAD <base>`, passing the plan and verification results as
    intent. Every iteration reviews the full range with all three sources.
-4. Land fixes as fix-up commits (or amend the latest commit if it is the natural home and unpushed),
-   re-verify (committing any verification fixes), and re-enter the loop. If a finding is marked
-   rollback, stop and surface it with the suggested approach rather than re-implementing.
+4. Record HEAD as the fix base, then land fixes as fix-up commits (or amend the latest commit if it
+   is the natural home and unpushed). Run `/simplify <fix-base>...HEAD` as in Execute. Re-verify
+   (committing any verification fixes) and re-enter the loop. If a finding is marked rollback, stop
+   and surface it with the suggested approach rather than re-implementing.
 5. Present the review summary, then what changed and any follow-ups (or that nothing changed).
 6. If the change goes out as a PR, draft its title and body per the repo's conventions and present
    them; run `gh pr create` only after the user approves.
