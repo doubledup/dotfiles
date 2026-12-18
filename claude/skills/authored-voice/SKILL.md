@@ -25,6 +25,8 @@ Review comments:
 - Bare labels are always non-blocking; only the `(blocking)` decoration makes a comment must-do. Use
   `(blocking)` only on `issue`, `suggestion`, `question`, `todo` or `chore`. `(if-minor)` asks for
   the change only if it stays small
+- A `chore:` links the process description that resolves it (a runbook or deploy doc); without a
+  known link, name the process rather than invent one
 - No bold in review comments, labels included: `nitpick: ...`, not `**nitpick:** ...`
 - Low-impact findings, when commented at all, are `nitpick:`, `typo:`, or `polish:`
 - `praise:` is optional, not expected in every review. Leave one only when something genuinely
