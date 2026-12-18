@@ -38,9 +38,9 @@ finding:
 - Label by kind of finding: `issue` for a defect, `todo` for a small, mechanical addition,
   `suggestion` for a better alternative, `question` for a finding the review couldn't verify and has
   no fix for (a finding with a fix keeps its label and asks its Open question in the text), `chore`
-  for a task outside the code (a deploy or config step) at HIGH; a MEDIUM one is a `todo`.
-- Decorations: `blocking` for HIGH, none for MEDIUM or on `chore`; a domain decoration where one
-  fits (`security` for a security-review finding, `test` for a test gap); `claude` last.
+  for a task outside the code (a deploy or config step).
+- Decorations: `blocking` for HIGH, none for MEDIUM; a domain decoration where one fits (`security`
+  for a security-review finding, `test` for a test gap); `claude` last.
   `issue (blocking, security, claude): ...`
 - Text: the claim as the subject, then one or two sentences on why it matters and the fix. The
   finding's Now/Example/Fix is written for a reader who hasn't seen the diff; the author has, so add
