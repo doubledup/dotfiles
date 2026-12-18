@@ -17,14 +17,14 @@ Review comments:
 
 - Format comments per Conventional Comments (conventionalcomments.org):
   `<label> [decorations]: <subject>`, then an optional discussion paragraph
-- Deliberate divergences from the spec: no bold, `praise:` optional, bare labels non-blocking
+- Deliberate divergences from the spec: no bold, `praise:` optional
 - Labels: `praise:`, `nitpick:`, `suggestion:`, `issue:`, `todo:`, `question:`, `thought:`,
   `chore:`, `note:`, `typo:`, `polish:`
 - Decorations go in one pair of parentheses after a space, comma-separated: `issue (blocking):`,
   `suggestion (security,if-minor):`
-- Bare labels are non-blocking, except `todo:` and `chore:`, which are must-do by definition. Use
-  `(blocking)` only on `issue`, `suggestion`, or `question`. `(if-minor)` asks for the change only
-  if it stays small
+- Bare labels are non-blocking, except `chore:`, which is blocking by definition. Use `(blocking)`
+  only on `issue`, `suggestion`, `question` or `todo`. `(if-minor)` asks for the change only if it
+  stays small
 - No bold in review comments, labels included: `nitpick: ...`, not `**nitpick:** ...`
 - Low-impact findings, when commented at all, are `nitpick:`, `typo:`, or `polish:`
 - `praise:` is optional, not expected in every review. Leave one only when something genuinely
