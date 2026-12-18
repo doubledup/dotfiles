@@ -186,3 +186,10 @@ the Now/Example/Fix form, so a reader who hasn't read the diff can follow the me
 source's shorthand into it rather than pasting it. Add a **Why it matters** line only when the
 Example doesn't make the impact plain, and an **Open question** line for an inference the review
 couldn't verify.
+
+When the user invoked `/full-review` directly, not from another skill, read
+`~/.claude/skills/i-have-adhd/SKILL.md` and shape this output by it. The format above wins where
+they conflict, with two resolutions: the closing next action goes after VERDICT as one `Next:` line,
+and every finding stays listed. Its persistence doesn't carry past this output: return to the
+session's usual style without a confirmation line, unless the user turned the mode on with
+`/i-have-adhd` earlier in the session.

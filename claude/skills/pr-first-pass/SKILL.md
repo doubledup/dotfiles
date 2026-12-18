@@ -75,3 +75,9 @@ any outside them into the body, and post once more. A second failure stops and r
 The review's `html_url`, full-review's VERDICT, the count of comments by label, any reduced coverage
 on full-review's Sources line (`jira unavailable`, `/security-review` `partial` or `no coverage`),
 and the LOW findings for the user's own pass.
+
+After posting (or printing the `--dry-run` drafts), read `~/.claude/skills/i-have-adhd/SKILL.md` and
+shape this report by it, or the Review step's nothing-posted message when that ends the run. Every
+LOW finding stays listed. Its persistence doesn't carry past that message: return to the session's
+usual style without a confirmation line, unless the user turned the mode on with `/i-have-adhd`
+earlier in the session.
