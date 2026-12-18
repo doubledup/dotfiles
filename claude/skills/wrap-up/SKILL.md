@@ -66,4 +66,8 @@ as one line naming who acts and what, most important first:
 3. Work other sessions, agents or people still owe, one line per owner; a notice already sent is
    done, not an action.
 
+Leave out work already tracked as its own issue, such as a follow-up ticket this session raised: the
+issue tracks it, so listing it here only repeats the backlog. Name the ticket once among what was
+closed.
+
 Don't start new work; offer it.
