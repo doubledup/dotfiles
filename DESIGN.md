@@ -240,10 +240,11 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   model doesn't know its knowledge is stale); a `CLAUDE.md` line (always loaded for a rare case)
 - Agents: one `reviewer` (plan and diff modes, ponytail preloaded) for the design lens built-ins
   lack: plan review, and diff review for plan conformance and over-engineering. It runs on Fable at
-  `effort: high` (Fable 5.2's default is medium), trading cost for review depth. Correctness and
-  security review use built-in `/code-review` and `/security-review`, which already fan out.
-  Rejected: splitting into spec/plan reviewers plus four diff specialists (more agents, no verify
-  pass, duplicates a maintained built-in)
+  `effort: high` (Fable 5.2's Claude Code default is medium, unlike its API default of high:
+  [model config](https://code.claude.com/docs/en/model-config#adjust-effort-level)), trading cost
+  for review depth. Correctness and security review use built-in `/code-review` and
+  `/security-review`, which already fan out. Rejected: splitting into spec/plan reviewers plus four
+  diff specialists (more agents, no verify pass, duplicates a maintained built-in)
 - Skills: `implement` (named so because built-in `ship` owns that name; plan, execute, review;
   starts at the plan, no spec phase; review loops cap at 3 iterations, then the user decides: 3
   more, proceed or stop; execute ends with `/simplify <base>...HEAD`, before verification so checks
