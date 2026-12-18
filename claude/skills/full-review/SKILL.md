@@ -191,5 +191,5 @@ When the user invoked `/full-review` directly, not from another skill, read
 `~/.claude/skills/i-have-adhd/SKILL.md` and shape this output by it. The format above wins where
 they conflict, with two resolutions: the closing next action goes after VERDICT as one `Next:` line,
 and every finding stays listed. Its persistence doesn't carry past this output: return to the
-session's usual style without a confirmation line, unless the user turned the mode on with
-`/i-have-adhd` earlier in the session.
+session's usual style without a confirmation line, unless the mode is still active (turned on with
+`/i-have-adhd` and not since turned off).

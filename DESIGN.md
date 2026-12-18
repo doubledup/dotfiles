@@ -331,12 +331,13 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
 - The review skills also apply it to the output the user reads: `full-review` when the user invokes
   it directly (its callers' own reports are what the user reads otherwise), and `pr-first-pass`'s
   final message, after posting so its drafted comments stay in `authored-voice`. Each reads the
-  vendored file at output time, names the two conflicts it resolves against its own format, and
-  scopes the persistence to that message unless the user turned the mode on earlier. Observed once:
-  the review output took the shape and the next reply returned to the session's style; Claude can't
-  unload the file, so a lingering mode is accepted. Rejected: preloading it into the `reviewer`
-  agent (`disable-model-invocation` blocks preloading, and the orchestrator, not the user, reads its
-  output); copying its rules into the review skills (drifts from the vendored copy)
+  vendored file at output time, names the conflicts it resolves against its own format, and scopes
+  the persistence to that message unless the mode is still active from `/i-have-adhd`. Observed
+  once: `full-review`'s output took the shape and the next reply returned to the session's style;
+  `pr-first-pass` is untested. Claude can't unload the file, so a lingering mode is accepted.
+  Rejected: preloading it into the `reviewer` agent (`disable-model-invocation` blocks preloading,
+  and the orchestrator, not the user, reads its output); copying its rules into the review skills
+  (drifts from the vendored copy)
 
 **File organization patterns:**
 

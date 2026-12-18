@@ -79,5 +79,5 @@ and the LOW findings for the user's own pass.
 After posting (or printing the `--dry-run` drafts), read `~/.claude/skills/i-have-adhd/SKILL.md` and
 shape this report by it, or the Review step's nothing-posted message when that ends the run. Every
 LOW finding stays listed. Its persistence doesn't carry past that message: return to the session's
-usual style without a confirmation line, unless the user turned the mode on with `/i-have-adhd`
-earlier in the session.
+usual style without a confirmation line, unless the mode is still active (turned on with
+`/i-have-adhd` and not since turned off).
