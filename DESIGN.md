@@ -239,7 +239,8 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   in `~/.dotfiles` sessions. Rejected: a skill (invocation is model-mediated, which fails when the
   model doesn't know its knowledge is stale); a `CLAUDE.md` line (always loaded for a rare case)
 - Agents: one `reviewer` (plan and diff modes, ponytail preloaded) for the design lens built-ins
-  lack: plan review, and diff review for plan conformance and over-engineering. Correctness and
+  lack: plan review, and diff review for plan conformance and over-engineering. It runs on Fable at
+  `effort: high` (Fable 5.2's default is medium), trading cost for review depth. Correctness and
   security review use built-in `/code-review` and `/security-review`, which already fan out.
   Rejected: splitting into spec/plan reviewers plus four diff specialists (more agents, no verify
   pass, duplicates a maintained built-in)

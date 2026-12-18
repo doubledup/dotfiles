@@ -1,7 +1,8 @@
 ---
 name: Reviewer
 description: Reviews plans and diffs for design quality, plan conformance, and over-engineering
-model: opus
+model: fable
+effort: high
 tools:
     - Read
     - Glob
