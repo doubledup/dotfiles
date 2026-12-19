@@ -259,12 +259,18 @@ must-nevers in deny rules. Budget: about 80 always-loaded lines.
   voice; rejected: an output style, inert while another style is active, and a rule, loaded every
   session), `parallel-sessions` (subagents in worktrees open draft PRs; this session reviews and
   merges them; repo facts live in each repo's CLAUDE.md), `pr-first-pass` (user-invoked only; posts
-  `full-review`'s MEDIUM+ findings on a colleague's PR as one review before the user's own; always
-  `COMMENT`, since approving or requesting changes belongs to the user's review; its body's
-  first-pass marker line is the one place Claude's authorship is stated outside the `claude`
-  decoration, true because the user hasn't read the drafts; rejected: `/code-review --comment`,
-  which posts unconfirmed findings not in the user's voice), `wrap-up` (end-of-session open threads;
-  closes only what needs no decision). No commands
+  `full-review`'s MEDIUM+ findings on a colleague's PR as one review before the user's own; a
+  finding that an open thread already raises goes in that thread as a reply, so the author reads one
+  thread per defect and sees a second review found it, and one the author declined isn't posted,
+  since pressing it is the user's call; always `COMMENT`, since approving or requesting changes
+  belongs to the user's review; its body's first-pass marker line is the one place Claude's
+  authorship is stated outside the `claude` decoration, true because the user hasn't read the
+  drafts; rejected: `/code-review --comment`, which posts unconfirmed findings not in the user's
+  voice; passing the PR's comments to `full-review`, which anchors its reviewers on others'
+  conclusions; carrying the replies in the review through a pending review and GraphQL
+  `addPullRequestReviewThreadReply`, which takes three calls and leaves a pending review behind when
+  one fails; unexercised: the existing-feedback match and the thread replies), `wrap-up`
+  (end-of-session open threads; closes only what needs no decision). No commands
 - Hooks: `worktree-create.sh` only (places every worktree, including subagents', flat under
   `~/code/worktrees/`, branched off the remote's default branch, instead of the repo's
   `.claude/worktrees`). Formatting and lint are enforced by each repo's own pre-commit hook; a
