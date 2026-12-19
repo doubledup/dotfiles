@@ -286,6 +286,11 @@
       "~/.dotfiles"
     ]
   },
+  "deniedMcpServers": [
+    {
+      "serverName": "plugin:engineering:slack"
+    }
+  ],
   "hooks": {
     "WorktreeCreate": [
       {
@@ -317,9 +322,6 @@
   "idleCompaction": false,
   "remoteControlAtStartup": false,
   "agentPushNotifEnabled": true,
-  "deniedMcpServers": [
-    { "serverName": "plugin:engineering:slack" }
-  ],
   "autoMode": {
     "environment": [
       "$defaults",
